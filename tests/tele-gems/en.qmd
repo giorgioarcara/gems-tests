@@ -14,6 +14,18 @@ pagetitle: "Tele-GEMS · English"
 The English protocols and instructions are translations of the original Italian test, provided for cross-cultural validation. The normative data and cut-offs come from the Italian sample.
 :::
 
+::: {.app-cta .tele}
+[<i class="bi bi-calculator"></i>]{.app-cta-icon}
+
+::: {.app-cta-text}
+[Compute cut-offs in your browser]{.app-cta-title}
+
+[Enter age, education, sex, Cognitive Reserve Index and the observed Tele-GEMS score to get the cut-off, directly in your browser.]{.app-cta-desc}
+:::
+
+[<i class="bi bi-box-arrow-up-right"></i> Online app](https://sonia-montemurro.shinyapps.io/Tele-GEMS_Shiny/){.btn-app}
+:::
+
 ## Main characteristics
 
 ::: {.facts}
@@ -67,7 +79,6 @@ The English protocols and instructions are translations of the original Italian 
 :::
 
 ::: {.btn-row}
-[<i class="bi bi-calculator"></i> Online cut-off calculator](https://sonia-montemurro.shinyapps.io/Tele-GEMS_Shiny/){.btn-ghost}
 [<i class="bi bi-file-earmark-spreadsheet"></i> Scoring sheet (Excel)](https://github.com/giorgioarcara/gems-tests/releases/download/materials-v1/tele-gems-scoring-sheet.xlsx){.btn-ghost}
 [<i class="bi bi-code-slash"></i> Shiny app for cut-offs, offline (.zip)](https://github.com/giorgioarcara/gems-tests/releases/download/materials-v1/tele-gems-shiny-app.zip){.btn-ghost}
 [<i class="bi bi-file-earmark-zip"></i> R analysis code (.zip)](https://github.com/giorgioarcara/gems-tests/releases/download/materials-v1/tele-gems-r-analysis.zip){.btn-ghost}

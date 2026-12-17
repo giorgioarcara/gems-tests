@@ -11,6 +11,18 @@ lang: it
 [Global Examination of Mental State · versione italiana]{.sub}
 :::
 
+::: {.app-cta}
+[<i class="bi bi-calculator"></i>]{.app-cta-icon}
+
+::: {.app-cta-text}
+[Calcola i cut-off nel browser]{.app-cta-title}
+
+[Ottieni il cut-off GEMS per età, sesso, scolarità e Indice di Riserva Cognitiva della persona, direttamente nel browser.]{.app-cta-desc}
+:::
+
+[<i class="bi bi-box-arrow-up-right"></i> App online](https://giorgioarcara.shinyapps.io/GEMS_app/){.btn-app}
+:::
+
 ## Caratteristiche principali
 
 ::: {.facts}
@@ -63,7 +75,6 @@ lang: it
 :::
 
 ::: {.btn-row}
-[<i class="bi bi-calculator"></i> Calcolo online dei cut-off](https://giorgioarcara.shinyapps.io/GEMS_app/){.btn-ghost}
 [<i class="bi bi-file-earmark-spreadsheet"></i> Calcolo del punteggio (Excel)](https://github.com/giorgioarcara/gems-tests/releases/download/materials-v1/gems-scoring-sheet.xlsx){.btn-ghost}
 [<i class="bi bi-code-slash"></i> Shiny app per i cut-off, offline (.zip)](https://github.com/giorgioarcara/gems-tests/releases/download/materials-v1/gems-shiny-app.zip){.btn-ghost}
 [<i class="bi bi-file-earmark-zip"></i> Codice R delle analisi (.zip)](https://github.com/giorgioarcara/gems-tests/releases/download/materials-v1/gems-r-analysis-2022-07-08.zip){.btn-ghost}

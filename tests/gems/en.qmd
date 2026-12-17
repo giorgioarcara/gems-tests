@@ -14,6 +14,18 @@ pagetitle: "GEMS · English"
 The English record forms and instructions are translations of the original Italian test, provided for use and cross-cultural adaptation. The normative data and cut-offs come from the Italian sample.
 :::
 
+::: {.app-cta}
+[<i class="bi bi-calculator"></i>]{.app-cta-icon}
+
+::: {.app-cta-text}
+[Compute cut-offs in your browser]{.app-cta-title}
+
+[Get the GEMS cut-off for a person's age, sex, education and Cognitive Reserve Index, directly in your browser.]{.app-cta-desc}
+:::
+
+[<i class="bi bi-box-arrow-up-right"></i> Online app](https://giorgioarcara.shinyapps.io/GEMS_app/){.btn-app}
+:::
+
 ## Main characteristics
 
 ::: {.facts}
@@ -66,7 +78,6 @@ The English record forms and instructions are translations of the original Itali
 :::
 
 ::: {.btn-row}
-[<i class="bi bi-calculator"></i> Online cut-off calculator](https://giorgioarcara.shinyapps.io/GEMS_app/){.btn-ghost}
 [<i class="bi bi-file-earmark-spreadsheet"></i> Scoring sheet (Excel)](https://github.com/giorgioarcara/gems-tests/releases/download/materials-v1/gems-scoring-sheet.xlsx){.btn-ghost}
 [<i class="bi bi-code-slash"></i> Shiny app for cut-offs, offline (.zip)](https://github.com/giorgioarcara/gems-tests/releases/download/materials-v1/gems-shiny-app.zip){.btn-ghost}
 [<i class="bi bi-file-earmark-zip"></i> R analysis code (.zip)](https://github.com/giorgioarcara/gems-tests/releases/download/materials-v1/gems-r-analysis-2022-07-08.zip){.btn-ghost}
