@@ -15,9 +15,9 @@ lang: it
 [<i class="bi bi-calculator"></i>]{.app-cta-icon}
 
 ::: {.app-cta-text}
-[Calcola i cut-off nel browser]{.app-cta-title}
+[Confronta i punteggi con i cut-off]{.app-cta-title}
 
-[Inserisci età, scolarità, sesso, Indice di Riserva Cognitiva e punteggio Tele-GEMS osservato per ottenere il cut-off, direttamente nel browser.]{.app-cta-desc}
+[Inserisci età, scolarità, sesso, Indice di Riserva Cognitiva e punteggio Tele-GEMS osservato per confrontarlo con il cut-off, direttamente nel browser.]{.app-cta-desc}
 :::
 
 [<i class="bi bi-box-arrow-up-right"></i> App online](https://sonia-montemurro.shinyapps.io/Tele-GEMS_Shiny/){.btn-app}

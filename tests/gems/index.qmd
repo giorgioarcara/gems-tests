@@ -18,18 +18,6 @@ pagetitle: "GEMS · Global Examination of Mental State"
 [<i class="bi bi-people"></i> 635 adults, 18–100 years]{.chip}
 :::
 
-::: {.app-cta}
-[<i class="bi bi-calculator"></i>]{.app-cta-icon}
-
-::: {.app-cta-text}
-[Compute cut-offs in your browser]{.app-cta-title}
-
-[Get the GEMS cut-off for a person's age, sex, education and Cognitive Reserve Index, directly in your browser.]{.app-cta-desc}
-:::
-
-[<i class="bi bi-box-arrow-up-right"></i> Online app](https://giorgioarcara.shinyapps.io/GEMS_app/){.btn-app}
-:::
-
 ::: {.prose}
 GEMS is a brief paper-and-pencil screening for global cognition. It is not tied to a specific diagnosis and can be used for impairments of any origin.
 Its 11 tasks cover **orientation, memory, working memory, visuo-spatial, visuo-constructional and planning abilities, perceptual and visual attention, language** (naming, comprehension and verbal fluency) and **pragmatics**.

@@ -18,18 +18,6 @@ pagetitle: "Tele-GEMS · Tele-Global Examination of Mental State"
 [<i class="bi bi-people"></i> 601 adults, 18+ years]{.chip}
 :::
 
-::: {.app-cta .tele}
-[<i class="bi bi-calculator"></i>]{.app-cta-icon}
-
-::: {.app-cta-text}
-[Compute cut-offs in your browser]{.app-cta-title}
-
-[Enter age, education, sex, Cognitive Reserve Index and the observed Tele-GEMS score to get the cut-off, directly in your browser.]{.app-cta-desc}
-:::
-
-[<i class="bi bi-box-arrow-up-right"></i> Online app](https://sonia-montemurro.shinyapps.io/Tele-GEMS_Shiny/){.btn-app}
-:::
-
 ::: {.prose}
 Tele-GEMS is a telephone-based cognitive screening, developed as the remote counterpart of GEMS.
 It mirrors the structure and items of the in-person test as closely as possible, so remote and in-person assessments can be compared, for example in follow-ups after a first assessment with GEMS.

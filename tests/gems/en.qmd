@@ -18,9 +18,9 @@ The English record forms and instructions are translations of the original Itali
 [<i class="bi bi-calculator"></i>]{.app-cta-icon}
 
 ::: {.app-cta-text}
-[Compute cut-offs in your browser]{.app-cta-title}
+[Compare scores with cut-offs]{.app-cta-title}
 
-[Get the GEMS cut-off for a person's age, sex, education and Cognitive Reserve Index, directly in your browser.]{.app-cta-desc}
+[Compare a GEMS score with the cut-off for the person's age, sex, education and Cognitive Reserve Index, directly in your browser.]{.app-cta-desc}
 :::
 
 [<i class="bi bi-box-arrow-up-right"></i> Online app](https://giorgioarcara.shinyapps.io/GEMS_app/){.btn-app}

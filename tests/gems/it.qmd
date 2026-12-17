@@ -15,9 +15,9 @@ lang: it
 [<i class="bi bi-calculator"></i>]{.app-cta-icon}
 
 ::: {.app-cta-text}
-[Calcola i cut-off nel browser]{.app-cta-title}
+[Confronta i punteggi con i cut-off]{.app-cta-title}
 
-[Ottieni il cut-off GEMS per età, sesso, scolarità e Indice di Riserva Cognitiva della persona, direttamente nel browser.]{.app-cta-desc}
+[Confronta un punteggio GEMS con il cut-off per età, sesso, scolarità e Indice di Riserva Cognitiva della persona, direttamente nel browser.]{.app-cta-desc}
 :::
 
 [<i class="bi bi-box-arrow-up-right"></i> App online](https://giorgioarcara.shinyapps.io/GEMS_app/){.btn-app}
